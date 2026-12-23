@@ -1,5 +1,11 @@
 # borderlands-goty-vr
 
+> ### ⏸️ Paused (2026-09-23)
+>
+> **There is already a VR mod for Borderlands GOTY Enhanced: [BL1GOTYVR](https://github.com/Mastersellz/BL1GOTYVR)** by Mastersellz. Use that one.
+>
+> Work on this project is paused. Everything here stays as it was for anyone who wants to read it.
+
 **Borderlands GOTY Enhanced** (2009; Enhanced 2019), a flat-to-VR modding project. Started 2026-09-15.
 
 | Folder | What lives here |
