@@ -1,6 +1,8 @@
 # Research index
 
-**Last `/gr` pass: 2026-12-12 — CHECK-IN.** Watch row re-checked: BL1GOTYVR released V0.5.8 (2026-12-03: hand-thrown grenades, buttonless hand reloads, better recentring); pointer in engine-research/inbox/.
+**Last `/gr` pass: 2026-12-23 — CHECK-IN.** Inbox empty; watch check only: BL1GOTYVR unchanged since 2026-12-03. Nothing new for our own work.
+
+_Previous: **Last `/gr` pass: 2026-12-12 — CHECK-IN.** Watch row re-checked: BL1GOTYVR released V0.5.8 (2026-12-03: hand-thrown grenades, buttonless hand reloads, better recentring); pointer in engine-research/inbox/._
 
 _Previous: **Last `/gr` pass: 2026-11-28 — CHECK-IN.** Inbox empty; watch-list re-check only: BL1GOTYVR V0.5.7.4 (2026-11-12); pointer in engine-research/inbox/._
 
